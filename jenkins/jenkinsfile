@@ -1,0 +1,14 @@
+pipeline {
+    agent any
+    stages {
+        stage('Clone Repo') {
+            steps { git '<YOUR_REPO_URL>' }
+        }
+        stage('Build Docker') {
+            steps { sh 'docker build -t data-pipeline .' }
+        }
+        stage('Run ETL') {
+            steps { sh 'docker run data-pipeline' }
+        }
+    }
+}

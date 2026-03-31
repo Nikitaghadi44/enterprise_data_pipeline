@@ -1,0 +1,250 @@
+2026-03-24 22:04:18,349 | INFO | Running SQL queries from sql/queries.sql
+2026-03-24 22:04:19,514 | ERROR | SQL execution failed: (pymysql.err.OperationalError) (1045, "Access denied for user 'root'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+2026-03-29 20:49:22,973 | INFO | ETL Pipeline Started
+2026-03-29 20:49:22,987 | ERROR | ETL Failed: name 'yaml' is not defined
+2026-03-29 20:54:09,174 | INFO | ETL Pipeline Started
+2026-03-29 20:54:09,234 | INFO | Loaded 200 records from data/data_200_rows.csv
+2026-03-29 20:54:09,235 | INFO | Cleaning data...
+2026-03-29 20:54:09,244 | INFO | Transforming data...
+2026-03-29 20:54:09,246 | INFO | Validating data...
+2026-03-29 20:54:09,250 | WARNING | High CPU Usage Detected!
+2026-03-29 20:54:09,252 | WARNING |        name department  cpu_usage
+4     Meena    Finance         82
+7     Arjun         IT         89
+11   Vikram      Sales         90
+21    Rahul         HR         91
+22    Manoj         IT         83
+23    Manoj         HR         95
+25    Manoj         IT         95
+38     Neha      Sales         86
+40    Kavya  Marketing         91
+55    Sneha         IT         87
+58   Vikram         HR         87
+61     Neha         IT         91
+63    Kavya      Sales         86
+67    Divya         HR         85
+71     Neha  Marketing         90
+74    Rahul    Finance         88
+78     Amit         HR         83
+79    Manoj  Marketing         82
+81     Neha  Marketing         93
+83    Manoj    Finance         85
+85     Amit    Finance         83
+92   Vikram      Sales         89
+94    Sneha         IT         86
+99    Manoj      Sales         94
+102  Suresh    Finance         88
+104   Divya  Marketing         90
+107   Divya    Finance         94
+113   Kavya         IT         90
+115   Divya    Finance         92
+128   Rahul  Marketing         84
+130  Vikram    Finance         85
+132    Ravi  Marketing         84
+141   Kiran         IT         83
+142  Vikram  Marketing         88
+147   Meena      Sales         94
+148   Anita  Marketing         94
+151    Ravi  Marketing         83
+154   Rahul      Sales         82
+155   Rahul      Sales         89
+165  Suresh         HR         85
+176  Suresh         HR         90
+177  Suresh         IT         83
+179  Vikram    Finance         92
+185   Kavya         IT         95
+187    Ravi    Finance         85
+188  Vikram      Sales         87
+194    Neha    Finance         89
+198   Anita         HR         91
+2026-03-29 20:54:11,118 | ERROR | ETL Failed: (pymysql.err.OperationalError) (1045, "Access denied for user 'root'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+2026-03-29 21:07:56,853 | INFO | ETL Pipeline Started
+2026-03-29 21:07:56,867 | ERROR | ETL Failed: while scanning for the next token
+found character '@' that cannot start any token
+  in "config/config.yaml", line 3, column 13
+2026-03-29 21:12:45,318 | INFO | ETL Pipeline Started
+2026-03-29 21:12:45,347 | ERROR | ETL Failed: while scanning for the next token
+found character '@' that cannot start any token
+  in "config/config.yaml", line 3, column 13
+2026-03-29 21:47:54,833 | INFO | ETL Pipeline Started
+2026-03-29 21:47:54,851 | INFO | Loaded 200 records from data/data_200_rows.csv
+2026-03-29 21:47:54,851 | INFO | Cleaning data...
+2026-03-29 21:47:54,851 | INFO | Transforming data...
+2026-03-29 21:47:54,857 | INFO | Validating data...
+2026-03-29 21:47:54,858 | WARNING | High CPU Usage Detected!
+2026-03-29 21:47:54,858 | WARNING |        name department  cpu_usage
+4     Meena    Finance         82
+7     Arjun         IT         89
+11   Vikram      Sales         90
+21    Rahul         HR         91
+22    Manoj         IT         83
+23    Manoj         HR         95
+25    Manoj         IT         95
+38     Neha      Sales         86
+40    Kavya  Marketing         91
+55    Sneha         IT         87
+58   Vikram         HR         87
+61     Neha         IT         91
+63    Kavya      Sales         86
+67    Divya         HR         85
+71     Neha  Marketing         90
+74    Rahul    Finance         88
+78     Amit         HR         83
+79    Manoj  Marketing         82
+81     Neha  Marketing         93
+83    Manoj    Finance         85
+85     Amit    Finance         83
+92   Vikram      Sales         89
+94    Sneha         IT         86
+99    Manoj      Sales         94
+102  Suresh    Finance         88
+104   Divya  Marketing         90
+107   Divya    Finance         94
+113   Kavya         IT         90
+115   Divya    Finance         92
+128   Rahul  Marketing         84
+130  Vikram    Finance         85
+132    Ravi  Marketing         84
+141   Kiran         IT         83
+142  Vikram  Marketing         88
+147   Meena      Sales         94
+148   Anita  Marketing         94
+151    Ravi  Marketing         83
+154   Rahul      Sales         82
+155   Rahul      Sales         89
+165  Suresh         HR         85
+176  Suresh         HR         90
+177  Suresh         IT         83
+179  Vikram    Finance         92
+185   Kavya         IT         95
+187    Ravi    Finance         85
+188  Vikram      Sales         87
+194    Neha    Finance         89
+198   Anita         HR         91
+2026-03-29 21:47:55,020 | ERROR | ETL Failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on 'Nikita665@localhost' ([Errno 11003] getaddrinfo failed)")
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+2026-03-29 21:51:04,933 | INFO | ETL Pipeline Started
+2026-03-29 21:51:04,945 | INFO | Loaded 200 records from data/data_200_rows.csv
+2026-03-29 21:51:04,946 | INFO | Cleaning data...
+2026-03-29 21:51:04,954 | INFO | Transforming data...
+2026-03-29 21:51:04,966 | INFO | Validating data...
+2026-03-29 21:51:04,972 | WARNING | High CPU Usage Detected!
+2026-03-29 21:51:04,975 | WARNING |        name department  cpu_usage
+4     Meena    Finance         82
+7     Arjun         IT         89
+11   Vikram      Sales         90
+21    Rahul         HR         91
+22    Manoj         IT         83
+23    Manoj         HR         95
+25    Manoj         IT         95
+38     Neha      Sales         86
+40    Kavya  Marketing         91
+55    Sneha         IT         87
+58   Vikram         HR         87
+61     Neha         IT         91
+63    Kavya      Sales         86
+67    Divya         HR         85
+71     Neha  Marketing         90
+74    Rahul    Finance         88
+78     Amit         HR         83
+79    Manoj  Marketing         82
+81     Neha  Marketing         93
+83    Manoj    Finance         85
+85     Amit    Finance         83
+92   Vikram      Sales         89
+94    Sneha         IT         86
+99    Manoj      Sales         94
+102  Suresh    Finance         88
+104   Divya  Marketing         90
+107   Divya    Finance         94
+113   Kavya         IT         90
+115   Divya    Finance         92
+128   Rahul  Marketing         84
+130  Vikram    Finance         85
+132    Ravi  Marketing         84
+141   Kiran         IT         83
+142  Vikram  Marketing         88
+147   Meena      Sales         94
+148   Anita  Marketing         94
+151    Ravi  Marketing         83
+154   Rahul      Sales         82
+155   Rahul      Sales         89
+165  Suresh         HR         85
+176  Suresh         HR         90
+177  Suresh         IT         83
+179  Vikram    Finance         92
+185   Kavya         IT         95
+187    Ravi    Finance         85
+188  Vikram      Sales         87
+194    Neha    Finance         89
+198   Anita         HR         91
+2026-03-29 21:51:05,219 | ERROR | ETL Failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on 'Nikita665@localhost' ([Errno 11003] getaddrinfo failed)")
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+2026-03-29 22:05:16,681 | INFO | ETL Pipeline Started
+2026-03-29 22:05:16,697 | ERROR | ETL Failed: 'paths'
+2026-03-29 22:11:20,624 | INFO | ETL Pipeline Started
+2026-03-29 22:11:20,642 | ERROR | ETL Failed: 'db'
+2026-03-29 22:20:14,205 | INFO | ETL Pipeline Started
+2026-03-29 22:20:14,210 | ERROR | ETL Failed: [Errno 2] No such file or directory: 'data/input/employee_data.csv'
+2026-03-30 22:35:43,393 | INFO | ETL Pipeline Started
+2026-03-30 22:35:43,397 | ERROR | ETL Failed: [Errno 2] No such file or directory: 'data/input/employee_data.csv'
+2026-03-30 22:36:55,024 | INFO | ETL Pipeline Started
+2026-03-30 22:36:55,024 | ERROR | ETL Failed: [Errno 2] No such file or directory: 'data/input/employee_data.csv'
+2026-03-30 22:37:06,673 | INFO | ETL Pipeline Started
+2026-03-30 22:37:06,706 | INFO | Loaded 200 records from data/data_200_rows.csv
+2026-03-30 22:37:06,707 | INFO | Cleaning data...
+2026-03-30 22:37:06,717 | INFO | Transforming data...
+2026-03-30 22:37:06,720 | INFO | Validating data...
+2026-03-30 22:37:06,723 | WARNING | High CPU Usage Detected!
+2026-03-30 22:37:06,725 | WARNING |        name department  cpu_usage
+4     Meena    Finance         82
+7     Arjun         IT         89
+11   Vikram      Sales         90
+21    Rahul         HR         91
+22    Manoj         IT         83
+23    Manoj         HR         95
+25    Manoj         IT         95
+38     Neha      Sales         86
+40    Kavya  Marketing         91
+55    Sneha         IT         87
+58   Vikram         HR         87
+61     Neha         IT         91
+63    Kavya      Sales         86
+67    Divya         HR         85
+71     Neha  Marketing         90
+74    Rahul    Finance         88
+78     Amit         HR         83
+79    Manoj  Marketing         82
+81     Neha  Marketing         93
+83    Manoj    Finance         85
+85     Amit    Finance         83
+92   Vikram      Sales         89
+94    Sneha         IT         86
+99    Manoj      Sales         94
+102  Suresh    Finance         88
+104   Divya  Marketing         90
+107   Divya    Finance         94
+113   Kavya         IT         90
+115   Divya    Finance         92
+128   Rahul  Marketing         84
+130  Vikram    Finance         85
+132    Ravi  Marketing         84
+141   Kiran         IT         83
+142  Vikram  Marketing         88
+147   Meena      Sales         94
+148   Anita  Marketing         94
+151    Ravi  Marketing         83
+154   Rahul      Sales         82
+155   Rahul      Sales         89
+165  Suresh         HR         85
+176  Suresh         HR         90
+177  Suresh         IT         83
+179  Vikram    Finance         92
+185   Kavya         IT         95
+187    Ravi    Finance         85
+188  Vikram      Sales         87
+194    Neha    Finance         89
+198   Anita         HR         91
+2026-03-30 22:37:08,148 | INFO | ETL Pipeline Completed Successfully!

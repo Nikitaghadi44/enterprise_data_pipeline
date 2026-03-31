@@ -1,0 +1,10 @@
+database:
+  username: root
+  password: '%40Nikita665'
+  host: localhost
+  port: 3306
+  database: project_db
+
+paths:
+  data_file: data/data_200_rows.csv
+  output_file: data/output/report.csv
